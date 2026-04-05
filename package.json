@@ -1,0 +1,21 @@
+{
+  "name": "orangehrm-playwright-bdd",
+  "version": "1.0.0",
+  "description": "OrangeHRM – Playwright + Cucumber BDD + TypeScript + POM + Data-Driven",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:tags": "cucumber-js --tags",
+    "report": "node utils/generateReport.js"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^10.3.2",
+    "@playwright/test": "^1.44.0",
+    "multiple-cucumber-html-reporter": "^3.6.0",
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
